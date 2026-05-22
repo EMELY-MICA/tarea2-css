@@ -1,0 +1,231 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f0e8;
+  color: #333;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #2d6a2d;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 1em;
+  display: inline-block;
+  padding: 8px 16px;
+  border: 2px solid white;
+  border-radius: 20px;
+}
+
+header nav a:hover {
+  background-color: white;
+  color: #2d6a2d;
+}
+
+/* ===== MAIN ===== */
+main {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+main h2 {
+  font-size: 2em;
+  color: #2d6a2d;
+  margin-bottom: 30px;
+}
+
+/* ===== TARJETAS - BOX MODEL ===== */
+.contenedor-tarjetas {
+  display: inline-block;
+}
+
+.tarjeta {
+  display: inline-block;
+  width: 280px;
+  margin: 15px;
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  vertical-align: top;
+  position: relative;
+}
+
+.tarjeta img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.tarjeta h3 {
+  color: #2d6a2d;
+  margin: 10px 0;
+}
+
+.tarjeta p {
+  font-size: 0.9em;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+/* ===== ETIQUETA BEST SELLER - POSITION ABSOLUTE ===== */
+.etiqueta-bestseller {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: #e63946;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.8em;
+  font-weight: bold;
+}
+
+/* ===== BOTONES ===== */
+.boton {
+  display: inline-block;
+  background-color: #2d6a2d;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.9em;
+}
+
+.boton:hover {
+  background-color: #1a4a1a;
+}
+
+/* ===== MENSAJE OCULTO - DISPLAY NONE ===== */
+.mensaje-oculto {
+  display: none;
+  background-color: #fff3cd;
+  padding: 15px;
+  margin: 20px auto;
+  border-radius: 8px;
+  max-width: 400px;
+}
+
+/* ===== ESPECIFICIDAD CSS ===== */
+p {
+  color: #333;
+}
+
+p.texto-clase {
+  color: #e63946;
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+p#texto-id {
+  color: #2d6a2d;
+  font-weight: bold;
+  font-size: 1.3em;
+  text-decoration: underline;
+}
+
+#especificidad {
+  background-color: #fff;
+  padding: 30px;
+  margin: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+#especificidad h2 {
+  color: #2d6a2d;
+}
+
+/* ===== RECOMENDACIONES ===== */
+#recomendaciones {
+  background-color: #2d6a2d;
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+#recomendaciones h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+#recomendaciones ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+#recomendaciones ul li {
+  padding: 8px 0;
+  font-size: 1em;
+}
+
+#recomendaciones ul li::before {
+  content: "🌽 ";
+}
+
+.boton-recomendacion {
+  display: inline-block;
+  background-color: white;
+  color: #2d6a2d;
+  padding: 10px 25px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.boton-recomendacion:hover {
+  background-color: #f0f0f0;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #1a1a1a;
+  color: #ccc;
+  text-align: center;
+  padding: 30px;
+}
+
+footer p {
+  margin: 5px 0;
+  color: #ccc;
+}
+
+/* ===== BOTÓN FIJO - POSITION FIXED ===== */
+.boton-arriba {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #2d6a2d;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.boton-arriba:hover {
+  background-color: #1a4a1a;
+}
